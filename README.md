@@ -1,4 +1,4 @@
-В коде Single_Cell_data_analysis содержится анализ РНК из клеток селезенки мыши и голого землекопа. 
+В коде Single_Cell_data_analysis_final содержится анализ РНК из клеток селезенки мыши и голого землекопа. 
 GEO accession number используемых данных: GSE132642 (ссылка: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132642). 
 Датасет выбран, поскольку он демонстрирует особенности иммунной системы голого землекопа в сравнении с другими грызунами. 
 Статья, в которой фигурирует данный датасет: Single-cell transcriptomics of the naked mole-rat reveals unexpected features of mammalian immunity (https://doi.org/10.1371/journal.pbio.3000528).
